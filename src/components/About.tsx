@@ -10,13 +10,10 @@ import {
 import { scrollTo } from "../lib/scroll";
 import { CountUp, LineReveal, Reveal, SectionTag } from "./fx";
 
-const EXPERIENCE_BULLETS = [
-  "Develop responsive interfaces for client websites and web applications.",
-  "Connect frontend components with backend APIs, authentication, and databases.",
-  "Build product interfaces and admin features based on project requirements.",
+const EDUCATION_HISTORY = [
+  { label: "XII (State Board)", school: "Shivaji Science College", year: "2023" },
+  { label: "X (State Board)", school: "Top Convent High School", year: "2021" },
 ];
-
-const EXPERIENCE_STACK = ["React", "Next.js", "Tailwind CSS", "Node.js", "PostgreSQL"];
 
 const QUICK_FACTS = [
   {
@@ -26,8 +23,8 @@ const QUICK_FACTS = [
   },
   {
     icon: Briefcase,
-    title: "Client Project Experience",
-    detail: "Web development at Bizleap Technologies",
+    title: "6-Month Internship",
+    detail: "Full Stack Developer Intern at Bizleap Inc, Nagpur",
   },
   {
     icon: Award,
@@ -154,55 +151,10 @@ export default function About() {
             </div>
           </div>
 
-          {/* ================= RIGHT: experience + education ================= */}
+          {/* ================= RIGHT: education + credentials ================= */}
           <div className="flex flex-col gap-5">
-            {/* Experience */}
-            <Reveal delay={0.12} y={44}>
-              <article className="group rounded-[24px] border border-line bg-surface p-6 transition-[border-color,box-shadow] duration-500 hover:border-line-strong hover:shadow-[var(--shadow)] sm:p-8">
-                <div className="flex items-center justify-between gap-3">
-                  <p className="flex items-center gap-2.5 font-mono text-[10px] uppercase tracking-[0.28em] text-accent">
-                    <span className="grid h-8 w-8 place-items-center rounded-lg bg-accent-soft">
-                      <Briefcase size={14} strokeWidth={1.8} />
-                    </span>
-                    Experience
-                  </p>
-                  <span className="rounded-full border border-line px-3 py-1 font-mono text-[10px] tracking-[0.14em] text-muted">
-                    June 2026 – Present
-                  </span>
-                </div>
-
-                <h3 className="mt-5 text-xl font-extrabold uppercase tracking-tight sm:text-2xl">
-                  Web Development Intern
-                </h3>
-                <p className="serif-it mt-1 text-[16px] text-ink2">Bizleap Technologies</p>
-
-                <ul className="mt-5 flex flex-col gap-3">
-                  {EXPERIENCE_BULLETS.map((b) => (
-                    <li key={b} className="flex gap-3 text-[14px] leading-relaxed text-ink2">
-                      <span
-                        className="mt-[7px] h-1.5 w-1.5 shrink-0 bg-accent"
-                        aria-hidden
-                      />
-                      {b}
-                    </li>
-                  ))}
-                </ul>
-
-                <div className="mt-6 flex flex-wrap gap-2 border-t border-line pt-5">
-                  {EXPERIENCE_STACK.map((s) => (
-                    <span
-                      key={s}
-                      className="rounded-md border border-line bg-surface2 px-2.5 py-1.5 font-mono text-[10px] uppercase tracking-[0.1em] text-ink2 transition-colors group-hover:border-line-strong"
-                    >
-                      {s}
-                    </span>
-                  ))}
-                </div>
-              </article>
-            </Reveal>
-
             {/* Education */}
-            <Reveal delay={0.22} y={44}>
+            <Reveal delay={0.12} y={44}>
               <article className="group rounded-[24px] border border-line bg-surface p-6 transition-[border-color,box-shadow] duration-500 hover:border-line-strong hover:shadow-[var(--shadow)] sm:p-8">
                 <div className="flex items-center justify-between gap-3">
                   <p className="flex items-center gap-2.5 font-mono text-[10px] uppercase tracking-[0.28em] text-accent">
@@ -219,7 +171,9 @@ export default function About() {
                 <h3 className="mt-5 text-xl font-extrabold uppercase tracking-tight sm:text-2xl">
                   B.Tech, Computer Engineering
                 </h3>
-                <p className="serif-it mt-1 text-[16px] text-ink2">GH Raisoni University</p>
+                <p className="serif-it mt-1 text-[16px] text-ink2">
+                  GH Raisoni University, Amravati
+                </p>
 
                 <div className="mt-5 flex items-baseline gap-3">
                   <span className="font-xwide text-3xl font-black text-accent">
@@ -234,6 +188,66 @@ export default function About() {
                   <span className="font-semibold text-ink">Relevant coursework:</span> Data
                   Structures &amp; Algorithms, Database Management Systems.
                 </p>
+
+                <div className="mt-4 grid gap-2.5 border-t border-line pt-4 sm:grid-cols-2">
+                  {EDUCATION_HISTORY.map((item) => (
+                    <div
+                      key={item.label}
+                      className="rounded-xl border border-line bg-surface2/60 px-3.5 py-2.5"
+                    >
+                      <div className="flex items-center justify-between gap-2">
+                        <span className="font-mono text-[10px] uppercase tracking-[0.14em] text-muted">
+                          {item.label}
+                        </span>
+                        <span className="font-mono text-[10px] text-accent">{item.year}</span>
+                      </div>
+                      <p className="mt-1 text-[13px] font-semibold text-ink">{item.school}</p>
+                    </div>
+                  ))}
+                </div>
+              </article>
+            </Reveal>
+
+            {/* Credentials & Internship Pointer */}
+            <Reveal delay={0.22} y={44}>
+              <article className="group rounded-[24px] border border-line bg-surface p-6 transition-[border-color,box-shadow] duration-500 hover:border-line-strong hover:shadow-[var(--shadow)] sm:p-8">
+                <div className="flex items-center justify-between gap-3">
+                  <p className="flex items-center gap-2.5 font-mono text-[10px] uppercase tracking-[0.28em] text-accent">
+                    <span className="grid h-8 w-8 place-items-center rounded-lg bg-accent-soft">
+                      <Award size={14} strokeWidth={1.8} />
+                    </span>
+                    Certifications &amp; Highlights
+                  </p>
+                  <button
+                    type="button"
+                    onClick={() => scrollTo("#experience")}
+                    className="flex items-center gap-1 font-mono text-[10px] uppercase tracking-[0.14em] text-accent transition-colors hover:text-ink"
+                  >
+                    Experience <ArrowUpRight size={12} />
+                  </button>
+                </div>
+
+                <ul className="mt-5 flex flex-col gap-3">
+                  <li className="flex items-start gap-3 text-[13.5px] leading-relaxed text-ink2">
+                    <span className="mt-[7px] h-1.5 w-1.5 shrink-0 bg-accent" aria-hidden />
+                    <span>
+                      <strong className="font-semibold text-ink">
+                        Bizleap Inc — Full Stack Developer Internship:
+                      </strong>{" "}
+                      Completed 6 months (Jun 2026 – Dec 2026) with verified completion
+                      certificate.
+                    </span>
+                  </li>
+                  <li className="flex items-start gap-3 text-[13.5px] leading-relaxed text-ink2">
+                    <span className="mt-[7px] h-1.5 w-1.5 shrink-0 bg-accent" aria-hidden />
+                    <span>
+                      <strong className="font-semibold text-ink">
+                        Deloitte — Data Analytics Job Simulation:
+                      </strong>{" "}
+                      Completed practical data analysis and visualization tasks.
+                    </span>
+                  </li>
+                </ul>
               </article>
             </Reveal>
           </div>

@@ -39,7 +39,7 @@ export default function Skills() {
       <div className="mx-auto max-w-[1600px] px-5 py-16 sm:px-8 lg:py-20">
         <div className="flex flex-wrap items-end justify-between gap-6">
           <div>
-            <SectionTag index="02" label="Capabilities &amp; Stack" />
+            <SectionTag index="03" label="Capabilities &amp; Stack" />
             <h2 className="mt-5 font-xwide text-[8vw] font-extrabold uppercase leading-[1] tracking-[-0.015em] sm:text-[5.5vw] lg:text-[3.4vw]">
               <LineReveal>The craft</LineReveal>
               <LineReveal delay={0.08}>

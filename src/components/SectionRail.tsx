@@ -6,6 +6,7 @@ import { EASE } from "./fx";
 const SECTIONS = [
   { id: "home", label: "Home" },
   { id: "about", label: "About" },
+  { id: "experience", label: "Experience" },
   { id: "skills", label: "Toolkit" },
   { id: "work", label: "Work" },
   { id: "contact", label: "Contact" },

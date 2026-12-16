@@ -188,9 +188,8 @@ html.theming * {
   font-family: "Poppins", "Archivo", ui-sans-serif, system-ui, sans-serif;
 }
 
-/* brush-script signature */
 .font-script {
-  font-family: "Pacifico", "Fraunces", cursive;
+  font-family: var(--font-sans);
 }
 
 .txt-outline {

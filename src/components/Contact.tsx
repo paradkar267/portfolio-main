@@ -42,9 +42,8 @@ function Field({
       <div className="flex items-center justify-between">
         <label
           htmlFor={name}
-          className={`font-mono text-[10px] uppercase tracking-[0.28em] transition-colors cursor-pointer ${
-            hasError ? "text-rose-400 font-semibold" : focus ? "text-accent" : "text-muted"
-          }`}
+          className={`font-mono text-[10px] uppercase tracking-[0.28em] transition-colors cursor-pointer ${hasError ? "text-rose-400 font-semibold" : focus ? "text-accent" : "text-muted"
+            }`}
         >
           {label}
         </label>
@@ -69,11 +68,10 @@ function Field({
             setFocus(false);
             onBlur?.(e);
           }}
-          className={`bg-anim mt-2 w-full resize-none rounded-2xl border bg-surface px-5 py-4 text-base text-ink outline-none transition-colors placeholder:text-muted/60 sm:text-[14px] ${
-            hasError
+          className={`bg-anim mt-2 w-full resize-none rounded-2xl border bg-surface px-5 py-4 text-base text-ink outline-none transition-colors placeholder:text-muted/60 sm:text-[14px] ${hasError
               ? "border-rose-500/80 focus:border-rose-500 bg-rose-500/[0.04]"
               : "border-line focus:border-accent"
-          }`}
+            }`}
         />
       ) : (
         <input
@@ -90,11 +88,10 @@ function Field({
             setFocus(false);
             onBlur?.(e);
           }}
-          className={`bg-anim mt-2 w-full rounded-2xl border bg-surface px-5 py-4 text-base text-ink outline-none transition-colors placeholder:text-muted/60 sm:text-[14px] ${
-            hasError
+          className={`bg-anim mt-2 w-full rounded-2xl border bg-surface px-5 py-4 text-base text-ink outline-none transition-colors placeholder:text-muted/60 sm:text-[14px] ${hasError
               ? "border-rose-500/80 focus:border-rose-500 bg-rose-500/[0.04]"
               : "border-line focus:border-accent"
-          }`}
+            }`}
         />
       )}
       {error && (
@@ -253,7 +250,7 @@ export default function Contact() {
         <div className="grid gap-16 lg:grid-cols-[1.15fr_0.85fr] lg:gap-24">
           {/* Left: massive CTA */}
           <div>
-            <SectionTag index="04" label="Contact — Let's Build" />
+            <SectionTag index="05" label="Contact — Let's Build" />
             <h2 className="mt-8 font-xwide text-[12vw] font-extrabold uppercase leading-[0.95] tracking-[-0.02em] sm:text-[9vw] lg:text-[5.6vw]">
               <LineReveal>Have an</LineReveal>
               <LineReveal delay={0.08}>idea? Let's</LineReveal>
@@ -429,11 +426,10 @@ export default function Contact() {
                   type="submit"
                   data-hover
                   disabled={status === "verifying" || status === "sending"}
-                  className={`flex w-full items-center justify-center gap-3 rounded-full py-4.5 text-[12px] font-bold uppercase tracking-[0.2em] transition-all duration-300 disabled:opacity-75 disabled:cursor-not-allowed ${
-                    status === "sent"
+                  className={`flex w-full items-center justify-center gap-3 rounded-full py-4.5 text-[12px] font-bold uppercase tracking-[0.2em] transition-all duration-300 disabled:opacity-75 disabled:cursor-not-allowed ${status === "sent"
                       ? "bg-emerald-600 text-white"
                       : "bg-ink text-bg hover:bg-accent hover:text-accent-ink"
-                  }`}
+                    }`}
                 >
                   {status === "verifying" ? (
                     <>

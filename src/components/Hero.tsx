@@ -222,16 +222,19 @@ export default function Hero() {
 
             <Reveal delay={1.15} className="mt-6 sm:mt-7 text-center sm:text-left">
               <p className="text-[13.5px] sm:text-[14px] leading-relaxed text-ink2">
-                Currently shipping client work at{" "}
-                <strong className="font-semibold text-ink">Bizleap Technologies</strong> ·
+                Currently shipping full-stack work with{" "}
+                <strong className="font-semibold text-ink">Bizleap Inc</strong> ·
                 Nagpur, India
               </p>
             </Reveal>
 
-            <Reveal delay={1.25} className="mt-6 sm:mt-8 self-center sm:self-end">
-              <span className="font-script inline-block -rotate-2 text-4xl leading-none text-accent sm:text-5xl">
-                Yash Paradkar
-              </span>
+            <Reveal delay={1.25} className="mt-6 sm:mt-8 self-center sm:self-start">
+              <div className="group inline-flex flex-col items-center sm:items-start select-none">
+                <span className="font-headline text-2xl sm:text-3xl font-bold tracking-tight text-accent transition-colors duration-300">
+                  Yash Paradkar
+                </span>
+                <span className="mt-1 h-[2px] w-12 bg-accent/60 transition-all duration-300 group-hover:w-full group-hover:bg-accent" />
+              </div>
             </Reveal>
           </div>
         </div>

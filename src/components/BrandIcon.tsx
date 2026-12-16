@@ -251,6 +251,41 @@ export default function BrandIcon({ name, className = "h-4 w-4" }: { name: strin
         <circle cx="19" cy="5" r="1.8" fill="#F59E0B" />
       </svg>
     );
+  if (key.includes("html") || key.includes("css"))
+    return (
+      <svg viewBox="0 0 24 24" className={className} fill="none" stroke="#E34F26" strokeWidth={1.9} strokeLinecap="round" strokeLinejoin="round" aria-hidden>
+        <polyline points="8 7 3 12 8 17" />
+        <polyline points="16 7 21 12 16 17" />
+        <line x1="13.5" y1="5" x2="10.5" y2="19" />
+      </svg>
+    );
+  if (key.includes("supabase"))
+    return (
+      <svg viewBox="0 0 24 24" className={className} aria-hidden>
+        <path d="M13.3 21.3c-.6.8-1.9.4-1.9-.6V13H4.6c-.9 0-1.4-1.1-.8-1.8L10.7 2.7c.6-.8 1.9-.4 1.9.6V11h6.8c.9 0 1.4 1.1.8 1.8l-6.9 8.5z" fill="#3ECF8E" />
+      </svg>
+    );
+  if (key.includes("prisma"))
+    return (
+      <svg viewBox="0 0 24 24" className={className} fill="none" stroke="currentColor" strokeWidth={1.8} strokeLinejoin="round" aria-hidden>
+        <path d="M12.6 2.6a1 1 0 0 0-1.7-.1L3.6 14.3a1 1 0 0 0 .1 1.1l4.8 6a1 1 0 0 0 1 .3l10.2-3a1 1 0 0 0 .6-1.4L12.6 2.6z" />
+        <path d="M11.6 3.5 9.5 21.5" />
+      </svg>
+    );
+  if (key.includes("pytorch"))
+    return (
+      <svg viewBox="0 0 24 24" className={className} fill="none" stroke="#EE4C2C" strokeWidth={2} strokeLinecap="round" aria-hidden>
+        <path d="M12 3a8 8 0 1 0 7.4 5" />
+        <circle cx="16.5" cy="5.5" r="1.3" fill="#EE4C2C" stroke="none" />
+      </svg>
+    );
+  if (key.includes("matplotlib"))
+    return (
+      <svg viewBox="0 0 24 24" className={className} fill="none" stroke="currentColor" strokeWidth={1.8} strokeLinecap="round" aria-hidden>
+        <path d="M3 3v18h18" />
+        <path d="M6 16c2-5 4-9 6-5s4 4 7-5" stroke="#11557C" strokeWidth={2} />
+      </svg>
+    );
   if (key.includes("classification"))
     return (
       <svg viewBox="0 0 24 24" className={className} fill="none" aria-hidden>

@@ -4,6 +4,7 @@ import { useEffect } from "react";
 import About from "./components/About";
 import Contact from "./components/Contact";
 import Cursor from "./components/Cursor";
+import Experience from "./components/Experience";
 import Hero from "./components/Hero";
 import Navbar from "./components/Navbar";
 import SectionRail from "./components/SectionRail";
@@ -83,6 +84,7 @@ export default function App() {
         <main className="relative z-10">
           <Hero />
           <About />
+          <Experience />
           <Skills />
           <Work />
           <Contact />

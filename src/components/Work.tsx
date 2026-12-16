@@ -461,7 +461,7 @@ export default function Work() {
       <div className="mx-auto max-w-[1600px] px-5 py-16 sm:px-8 lg:py-20">
         <div className="flex flex-wrap items-end justify-between gap-6">
           <div>
-            <SectionTag index="03" label="Selected Projects 2025–2026" />
+            <SectionTag index="04" label="Selected Projects 2025–2026" />
             <h2 className="mt-5 font-xwide text-[8vw] font-extrabold uppercase leading-[1] tracking-[-0.015em] sm:text-[5.5vw] lg:text-[3.4vw]">
               <LineReveal>Work that</LineReveal>
               <LineReveal delay={0.08}>

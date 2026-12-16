@@ -1,5 +1,6 @@
 export const NAV_LINKS = [
   { label: "About", href: "#about" },
+  { label: "Experience", href: "#experience" },
   { label: "Toolkit", href: "#skills" },
   { label: "Work", href: "#work" },
   { label: "Contact", href: "#contact" },
@@ -18,7 +19,7 @@ export const HERO_MARQUEE = [
 export const STATS = [
   { value: 8.66, decimals: 2, suffix: "", label: "CGPA — Distinction", sub: "GH Raisoni University · CE" },
   { value: 5, decimals: 0, suffix: "+", label: "Products Shipped Live", sub: "Full-Stack & Client Work" },
-  { value: 6, decimals: 0, suffix: "mo", label: "Industry Internship", sub: "Bizleap Technologies" },
+  { value: 6, decimals: 0, suffix: "mo", label: "Industry Internship", sub: "Bizleap Inc, Nagpur" },
   { value: 25, decimals: 0, suffix: "+", label: "Technologies Mastered", sub: "Frontend · Backend · ML/AI" },
 ];
 
@@ -33,6 +34,7 @@ export const SKILL_GROUPS = [
       { name: "TypeScript" },
       { name: "JavaScript" },
       { name: "Tailwind CSS" },
+      { name: "HTML5 & CSS3" },
       { name: "Motion" },
     ],
   },
@@ -43,10 +45,12 @@ export const SKILL_GROUPS = [
     skills: [
       { name: "Node.js" },
       { name: "Express" },
-      { name: "PostgreSQL" },
+      { name: "PostgreSQL (Neon)" },
+      { name: "Supabase" },
+      { name: "Prisma" },
       { name: "MongoDB" },
       { name: "REST APIs" },
-      { name: "JWT Auth" },
+      { name: "Better Auth / JWT" },
     ],
   },
   {
@@ -55,6 +59,7 @@ export const SKILL_GROUPS = [
     blurb: "Predictive modeling, neural architectures & RAG.",
     skills: [
       { name: "TensorFlow" },
+      { name: "PyTorch" },
       { name: "Keras" },
       { name: "scikit-learn" },
       { name: "Neural Networks" },
@@ -68,6 +73,7 @@ export const SKILL_GROUPS = [
       { name: "Vector Search" },
       { name: "Python" },
       { name: "Pandas / NumPy" },
+      { name: "Matplotlib" },
     ],
   },
   {
@@ -109,24 +115,24 @@ export interface Project {
 export const PROJECTS: Project[] = [
   {
     id: "jewel-bot",
-    title: "Jewel Bot — AI Jewellery Assistant",
+    title: "Jewel Bot — AI Chatbot & Admin Panel",
     category: "AI Chatbot & Discovery",
     type: "AI Products",
     year: "2026",
     role: "AI & Full-Stack Developer",
     client: "Fine Jewellery Client Project",
     description:
-      "Conversational AI sales and discovery assistant powered by Gemini 2.5 Flash, featuring customer consultation chat and an administrative management vault.",
-    long: "A production-grade AI conversational platform engineered for a luxury jewellery brand. Designed to replicate an in-store diamond and jewellery consultant, the bot interprets complex natural language inquiries regarding carat, metal purity, certification, pricing, and occasions, providing intelligent real-time recommendations. The system is split into two synchronized interfaces: a seamless customer-facing discovery chat and a secure administrative vault for inventory management, lead tracking, and pricing rules.",
+      "Conversational AI sales and discovery assistant powered by Gemini 2.5 Flash, featuring WhatsApp integration, customer enquiry chat, and a Neon Postgres admin panel.",
+    long: "A production-grade AI conversational platform engineered for a jewellery business to handle customer enquiries. Designed to replicate an in-store consultant, the bot interprets complex natural language inquiries regarding carat, metal purity, certification, pricing, and occasions, providing intelligent real-time recommendations. Integrated directly with WhatsApp alongside a synchronized customer-facing chat interface and an administrative management panel connected to Neon Postgres.",
     highlights: [
       "Gemini 2.5 Flash AI Engine: Hand-tuned prompt engineering ensuring grounded, on-brand jewellery consultation and zero hallucinations.",
-      "Dual Client & Admin Interfaces: Real-time customer chat interface paired with an administrative management dashboard.",
-      "Neon Postgres Backend: Serverless PostgreSQL integration storing product inventory, chat logs, and customer inquiries with type-safe queries.",
+      "Chatbot & WhatsApp Integration: Built the chatbot interface, integrated it with WhatsApp, and designed the customer interaction workflow.",
+      "Admin Panel & Neon Postgres: Developed the admin management UI connected to Neon PostgreSQL for inventory data, leads, and chatbot responses.",
       "Next.js App Router Architecture: Fast streaming responses, server components, and responsive mobile-optimized UI.",
     ],
     architecture:
-      "Built with Next.js App Router and TypeScript. Chat completions are streamed from Google's Gemini 2.5 Flash API with token-level streaming for immediate perceived responsiveness. Customer inquiries, product catalog embeddings, and consultation histories are persisted in a serverless Neon PostgreSQL database via secure REST API routes.",
-    stack: ["Next.js", "Gemini 2.5 Flash", "TypeScript", "Neon Postgres", "Tailwind CSS", "Vercel"],
+      "Built with Next.js App Router and TypeScript. Chat completions are powered by Google's Gemini 2.5 Flash API with WhatsApp workflow integration. Customer inquiries, product catalog data, and consultation histories are persisted in a serverless Neon PostgreSQL database.",
+    stack: ["Next.js", "Gemini 2.5 Flash", "WhatsApp API", "TypeScript", "Neon Postgres", "Tailwind CSS"],
     image: "/images/project-jewelbot.webp",
     live: "https://jewel-bota.vercel.app",
     github: "https://github.com/paradkar267/jewel-bot",
@@ -160,20 +166,20 @@ export const PROJECTS: Project[] = [
     category: "Design System & SaaS",
     type: "SaaS & Tools",
     year: "2026",
-    role: "Frontend & Product Engineer",
-    client: "Bizleap Technologies",
+    role: "Full-Stack Developer Intern",
+    client: "Bizleap Inc",
     description:
-      "Production-ready website template marketplace with live responsive preview sandboxes, design token customizer, and one-click deployment handoffs.",
-    long: "A curated marketplace and library of modern website templates engineered at Bizleap Technologies for founders, agencies, and creators. Features interactive live sandbox previews with simulated device viewports, category intelligence, design token customization, and streamlined code delivery handoffs. Designed for sub-second first contentful paint and frictionless template evaluation.",
+      "Production-ready digital template marketplace featuring React & Supabase cart/checkout flows, Razorpay payments, coupon validation, and live preview sandboxes.",
+    long: "A curated marketplace and library of modern website templates engineered at Bizleap Inc for founders, agencies, and creators. Built the cart and multi-step checkout flow with coupon validation, cross-sell recommendations, interactive live sandbox previews, and Razorpay payment processing.",
     highlights: [
+      "Cart & Multi-Step Checkout: Built end-to-end cart state and multi-step checkout flow with coupon validation and cross-sell recommendations.",
+      "Supabase & Razorpay Integration: Managed template catalog, order persistence, and payment verification seamlessly.",
       "Interactive Live Sandboxes: Embedded device previewers allowing users to test templates across mobile, tablet, and desktop breakpoints.",
-      "Design Token System: Modular Tailwind CSS token structure enabling rapid theme re-skinning in minutes.",
-      "Sub-Second Performance: React Server Components and Next.js optimization ensuring instant page loads with rich media.",
-      "Instant Deployment Kits: One-click export handoffs configured for immediate deployment to Vercel and Netlify.",
+      "Sub-Second Performance: Optimized React components and Tailwind CSS design tokens for instant template evaluation.",
     ],
     architecture:
-      "Architected on Next.js with React Server Components for near-instant rendering. PostgreSQL manages template catalog metadata, analytics, and license validation. Dynamic iframe isolation ensures safe, responsive preview rendering of live templates.",
-    stack: ["Next.js", "React", "PostgreSQL", "Tailwind CSS", "Framer Motion", "Vercel"],
+      "Architected with React, Next.js, and Supabase for authentication, cart/order persistence, and coupon validation, paired with Razorpay for transactional checkout.",
+    stack: ["React", "Next.js", "Supabase", "Razorpay", "Tailwind CSS", "Framer Motion"],
     image: "/images/bttemplate.webp",
     live: "https://bt-templates.vercel.app",
   },
@@ -186,17 +192,17 @@ export const PROJECTS: Project[] = [
     role: "Full-Stack Web Developer",
     client: "Rajwadi Rajputi Poshak",
     description:
-      "Luxury ethnic-wear e-commerce storefront featuring editorial lookbooks, festive drop countdowns, and Razorpay payment integration.",
-    long: "A digital flagship commerce platform built for Rajwadi Rajputi Poshak, a heritage royal clothing label. Combines luxury aesthetics with performance-tuned engineering: editorial collection lookbooks, festive drops with live countdown timers, dynamic product filtering, real-time inventory management, and a seamless Razorpay checkout funnel tuned for high conversion.",
+      "Luxury ethnic-wear D2C e-commerce platform with Next.js, Prisma, Neon PostgreSQL, Razorpay checkout, order analytics admin dashboard, and Meta WhatsApp notifications.",
+    long: "A full-stack D2C e-commerce platform and admin suite built for Rajwadi Rajputi Poshak, a traditional Rajasthani clothing and jewellery label. Engineered the backend, Better Auth authentication, Cloudinary media pipelines, Razorpay payments, an admin dashboard with order analytics, automated WhatsApp Business API notifications via Meta Cloud API, and complete site redesigns.",
     highlights: [
-      "Editorial Lookbooks & Drops: High-fashion collection presentation with countdown mechanics for limited festive releases.",
-      "Razorpay Payment Gateway: Secure transactional checkout with automated webhook processing and instant order confirmation.",
-      "Mobile-First Luxury UX: Lightweight image pipelines and CDN caching optimized for fast loading on 4G cellular networks.",
-      "Inventory & Order Tracking: Real-time stock status monitoring with automated notification pipelines.",
+      "Full-Stack D2C Architecture: Built backend APIs and admin panel with Next.js, TypeScript, Prisma, Neon PostgreSQL, Cloudinary, and Better Auth.",
+      "Order Analytics & Admin Suite: Built a comprehensive admin dashboard for tracking orders, inventory, and sales analytics.",
+      "WhatsApp Business API Notifications: Configured real-time automated order notifications via Meta Cloud API.",
+      "Razorpay Payment Gateway & Redesigns: Implemented secure transactional checkout and executed full storefront redesigns.",
     ],
     architecture:
-      "Next.js SSR storefront connected to a Node.js/Express backend and MongoDB cluster. Images are optimized via modern WebP delivery pipelines. Secure payment session handling implemented with Razorpay API and verified signature webhooks.",
-    stack: ["Next.js", "Node.js", "Express", "MongoDB", "Razorpay", "Tailwind CSS"],
+      "Next.js and TypeScript full-stack storefront backed by Prisma ORM and Neon PostgreSQL, with Better Auth session management, Cloudinary media optimization, Razorpay payments, and Meta Cloud API WhatsApp webhooks.",
+    stack: ["Next.js", "TypeScript", "Prisma", "Neon Postgres", "Razorpay", "Better Auth", "Cloudinary"],
     image: "/images/rajwadi.webp",
     live: "https://www.rajwadirajputiposhak.com",
   },
@@ -209,17 +215,17 @@ export const PROJECTS: Project[] = [
     role: "Full-Stack Developer",
     client: "Hey Investor Nagpur",
     description:
-      "Nagpur real estate discovery platform with verified listings, locality-level filters, interactive maps, and direct buyer enquiry routing.",
-    long: "A property intelligence and discovery platform tailored specifically for the Nagpur real estate ecosystem. Enables buyers, commercial investors, and tenants to explore verified properties with localized insights, price per sq.ft analytics, locality amenities, and interactive map views. Includes an automated buyer enquiry pipeline that routes qualified leads directly to certified property advisors without intermediary friction.",
+      "Real estate CRM and discovery platform built on Next.js and Supabase, featuring a property recommendation chatbot, editorial blog section, and interactive locality filters.",
+    long: "A property intelligence and real estate CRM platform tailored for the Nagpur real estate ecosystem. Built on Next.js and Supabase, featuring an AI-assisted property recommendation chatbot, a dedicated real estate insights blog section, localized price analytics, interactive maps, and automated buyer enquiry routing.",
     highlights: [
-      "Multi-Facet Search & Filters: Detailed filtering across budget, BHK configuration, furnishing, and Nagpur micro-markets.",
-      "Direct Lead Generation Pipeline: Instant inquiry routing to certified consultants with contact verification.",
-      "Interactive Map Integration: Google Maps API mapping property boundaries and proximity to schools, hospitals, and metro stations.",
+      "Property Recommendation Chatbot: Developed an interactive chatbot guiding buyers to matching listings based on budget and preferences.",
+      "CRM & Blog Section: Built a content-rich blog section and lead management workflow on Next.js and Supabase.",
+      "Multi-Facet Search & Maps: Detailed filtering across Nagpur micro-markets paired with Google Maps boundary views.",
       "SEO-First Architecture: Programmatic metadata and semantic HTML driving top search ranks for regional real estate queries.",
     ],
     architecture:
-      "React frontend with Tailwind CSS and responsive design patterns. RESTful API powered by Node.js and Express connected to MongoDB for property schema and user analytics. Map interfaces integrated using Google Maps JavaScript API.",
-    stack: ["React", "Node.js", "Express", "MongoDB", "Google Maps API", "Tailwind CSS"],
+      "Built on Next.js and Supabase for real-time listings, CRM lead workflows, blog publishing, and conversational property recommendations alongside Google Maps API.",
+    stack: ["Next.js", "Supabase", "TypeScript", "Google Maps API", "Tailwind CSS"],
     image: "/images/heyinvester.webp",
     live: "https://www.heyinvestor.in",
   },
@@ -283,8 +289,8 @@ export const SOCIAL_HANDLE = "@paradkar267";
 /* compact discipline rows shown on the right of the hero */
 export const HERO_SKILLS = [
   { label: "Frontend Engineering", stack: "React · Next.js · TypeScript" },
-  { label: "Backend & APIs", stack: "Node.js · Express · PostgreSQL" },
-  { label: "AI & Machine Learning", stack: "Gemini Flash · scikit-learn · TensorFlow" },
+  { label: "Backend & Databases", stack: "Node.js · PostgreSQL · Prisma · Supabase" },
+  { label: "AI & Machine Learning", stack: "Gemini Flash · PyTorch · TensorFlow" },
 ];
 
 export const EMAIL = "yashparadkar63@gmail.com";
